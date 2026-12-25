@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#0F1419</color>
+    <color name="bg_card">#1A222C</color>
+    <color name="bg_input">#111820</color>
+    <color name="border">#2C3A48</color>
+
+    <color name="text_primary">#E6EDF3</color>
+    <color name="text_secondary">#9DAAB8</color>
+    <color name="text_muted">#6E7D8C</color>
+
+    <color name="accent">#2F81F7</color>
+    <color name="green">#3FB950</color>
+    <color name="red">#F85149</color>
+    <color name="amber">#D29922</color>
+
+    <color name="button_normal">#263241</color>
+    <color name="button_pressed">#35475D</color>
+    <color name="button_disabled">#1C242E</color>
+    <color name="button_text">#E6EDF3</color>
+    <color name="button_text_disabled">#5C6B7A</color>
+
+    <color name="pill_ok_bg">#1B3A2A</color>
+    <color name="pill_ok_text">#3FB950</color>
+    <color name="pill_off_bg">#3A1F1F</color>
+    <color name="pill_off_text">#F85149</color>
+    <color name="urgent_bg">#5A2020</color>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CameraHubDvr</string>
+    <string name="title">Camera Hub DVR</string>
+
+    <string name="service_connected">服务:已连接</string>
+    <string name="service_disconnected">服务:未连接</string>
+    <string name="product_unknown">产品: -</string>
+    <string name="caps_unknown">能力: -</string>
+
+    <string name="section_status">运行状态</string>
+    <string name="section_actions">操作</string>
+    <string name="section_preview">实时预览</string>
+    <string name="section_log">事件日志</string>
+    <string name="preview_waiting">等待预览...</string>
+    <string name="preview_idle">预览: IDLE</string>
+    <string name="preview_stats_empty">帧: --    丢弃: --    错误: --</string>
+
+    <string name="label_record">录制状态</string>
+    <string name="urgent_tag">急录</string>
+    <string name="label_push">推流状态</string>
+    <string name="label_snapshot">最近抓拍</string>
+
+    <string name="btn_configure">配置默认策略</string>
+    <string name="btn_start">开始录制</string>
+    <string name="btn_stop">停止录制</string>
+    <string name="btn_urgent">急录</string>
+    <string name="btn_snapshot">抓拍</string>
+    <string name="btn_refresh">刷新统计</string>
+    <string name="btn_push_start">开始推流</string>
+    <string name="btn_push_stop">停止推流</string>
+
+    <string name="hint_push_url">推流 URL，例如 rtsp://192.168.1.10:554/live</string>
+    <string name="hint_push_params">推流参数 JSON（默认 1280x720@25）</string>
+
+    <string name="log_empty">暂无事件</string>
+    <string name="toast_push_url_empty">请输入推流 URL</string>
+    <string name="toast_snapshot_ok">抓拍成功</string>
+    <string name="toast_snapshot_fail">抓拍失败</string>
+
+    <string name="status_connected">已连接 camerahub 服务</string>
+    <string name="status_disconnected">服务未连接: %1$s</string>
+    <string name="status_running">执行中: %1$s…</string>
+    <string name="status_action_ok">%1$s 成功</string>
+    <string name="status_error">错误: %1$s</string>
+    <string name="status_stats_refreshed">已刷新统计</string>
+    <string name="status_snapshot_ok">抓拍成功: %1$s</string>
+    <string name="action_configure">配置</string>
+    <string name="action_start">开始录制</string>
+    <string name="action_stop">停止录制</string>
+    <string name="action_urgent">急录</string>
+    <string name="action_snapshot">抓拍</string>
+    <string name="action_push_start">开始推流</string>
+    <string name="action_push_stop">停止推流</string>
+</resources>

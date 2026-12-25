@@ -1,0 +1,61 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.skyworth.car.camerahubdvr'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.skyworth.car.camerahubdvr"
+        minSdk 29
+        targetSdk 29
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    signingConfigs {
+        platform {
+            storeFile file("../keystore/platform.keystore")
+            keyAlias 'platform'
+            keyPassword 'android'
+            storePassword 'android'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            debuggable false
+            zipAlignEnabled true
+            shrinkResources false
+            signingConfig signingConfigs.platform
+        }
+        debug {
+            minifyEnabled false
+            debuggable true
+            zipAlignEnabled false
+            shrinkResources false
+            signingConfig signingConfigs.platform
+        }
+    }
+
+    buildFeatures {
+        aidl true
+    }
+
+    lint {
+        // 系统应用（非 Google Play），按设备 Android 10 保持 targetSdk 29
+        disable 'ExpiredTargetSdkVersion'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // 仅使用 Android SDK + org.json，无第三方依赖
+}
